@@ -1,6 +1,8 @@
-Git Kraken Guide if you need to use it
+Git Kraken Guide if you need to use it official guide:
 
 https://support.gitkraken.com/start-here/guide
+
+My guide is also on this wiki for setting it up.
 
 Heres some links to the open source project I learned from they should help you do most of the things you need, just obviously this isn't runelite its TBDProject
 
