@@ -2,6 +2,7 @@ This is my git kraken guide, if you haven't already first go to the code page of
 
 ![](https://gyazo.com/9ca36ab060efca2f680b537182e4d9c6)
 ![](https://gyazo.com/521ef7d91790eb87ba4dea1fd39a335f)
+https://gyazo.com/62762576022076d54b803e451da56527
 
 Next when you first get through the initial gitkraken setup sign in with the github account that you plan on using for this assignment. Make sure you are already signed in with said account.
 
