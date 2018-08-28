@@ -8,3 +8,7 @@ https://github.com/runelite/runelite/wiki/Beginner%27s-Guide-To-Git
 
 https://github.com/runelite/runelite/wiki/Git-Cheat-Sheet
 
+Kotlin Guide if we use it
+
+https://kotlinlang.org/docs/tutorials/kotlin-android.html
+
