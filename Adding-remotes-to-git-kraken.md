@@ -1,1 +1,3 @@
 You should be making two remotes on git kraken. These remotes are places where you are going to push and pull to. One will be a remote to this repository and the other to your forked repository. Name them what you like but typically one is called origin by default (name this myForkedRepo or something) and the other is call upstream, the upstream being where you will pull from (this) and the myForkedRepo your personal copy you can push and pull to without needing to make a pull request.
+
+There is a little button once you have made your project on the left side if you hover over remote and you can add Github repos you want to push and pull to. Whenever making changes make sure before pushing/pulling that the repo you have selected is your own otherwise pushes wont work.
