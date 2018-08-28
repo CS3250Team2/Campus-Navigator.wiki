@@ -7,6 +7,7 @@ https://gyazo.com/521ef7d91790eb87ba4dea1fd39a335f
 Next when you first get through the initial gitkraken setup sign in with the github account that you plan on using for this assignment. Make sure you are already signed in with said account.
 
 https://gyazo.com/531950312d9108271df848e772373c1c
+
 accept authentication with github
 
 https://gyazo.com/9bc8e157ba9b456873b9ebb84dc0cc50
