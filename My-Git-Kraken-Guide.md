@@ -1,4 +1,6 @@
-This is my git kraken guide, if you haven't already first go to the code page of our github and fork the repository
+
+
+This is my git kraken guide, if you haven't already first go to the code page of our github and fork the repository these gyazo links will show you images of the processes.
 
 https://gyazo.com/9ca36ab060efca2f680b537182e4d9c6
 
