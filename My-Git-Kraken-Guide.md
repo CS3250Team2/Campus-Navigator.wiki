@@ -8,6 +8,7 @@ Next when you first get through the initial gitkraken setup sign in with the git
 
 https://gyazo.com/531950312d9108271df848e772373c1c
 accept authentication with github
+
 https://gyazo.com/9bc8e157ba9b456873b9ebb84dc0cc50
 
 say no to paying money for gitkraken
