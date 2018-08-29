@@ -20,5 +20,11 @@ https://kotlinlang.org/docs/tutorials/kotlin-android.html
 
 Framework and UI design:
 
+UI:
+
 https://reactjs.org/
+
+Server framework:
+
+https://nodejs.org/en/
 
