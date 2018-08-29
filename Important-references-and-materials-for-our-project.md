@@ -18,3 +18,7 @@ Kotlin Guide if we use it
 
 https://kotlinlang.org/docs/tutorials/kotlin-android.html
 
+Framework and UI design:
+
+https://reactjs.org/
+
