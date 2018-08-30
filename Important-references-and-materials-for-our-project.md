@@ -28,3 +28,6 @@ Server framework:
 
 https://nodejs.org/en/
 
+Express backend to frontend communication.
+
+https://expressjs.com/
