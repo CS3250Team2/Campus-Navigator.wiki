@@ -14,10 +14,6 @@ https://github.com/runelite/runelite/wiki/Beginner%27s-Guide-To-Git
 
 https://github.com/runelite/runelite/wiki/Git-Cheat-Sheet
 
-Kotlin Guide if we use it
-
-https://kotlinlang.org/docs/tutorials/kotlin-android.html
-
 Framework and UI design:
 
 UI:
@@ -40,3 +36,7 @@ Possible resources we can consolidate into our own website:
 **Auraria Parking**: https://www.ahec.edu/services-departments/parking
 
 **AHEC Finals schedule**: http://dillon.ahec.edu/mastercalendar/MasterCalendar.aspx
+
+React tutorial
+
+https://reactjs.org/tutorial/tutorial.html
