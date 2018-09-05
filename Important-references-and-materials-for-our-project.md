@@ -40,3 +40,7 @@ Possible resources we can consolidate into our own website:
 React tutorial
 
 https://reactjs.org/tutorial/tutorial.html
+
+How to use this wiki:
+
+https://help.github.com/articles/about-github-wikis/
