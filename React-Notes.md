@@ -30,10 +30,13 @@
 
 ## Useful Notes/Common Practices
 ### React
-* Every React component has a built-in **props.children** argument
-* Method references can be passed as props to other components
+* Every React component has a built-in **props.children** argument.
+* Method references can be passed as props to other components.
 
 * Both Firefox and Chrome have a React Developer Tools plugin that makes live development much easier.
+* If you are using Visual Studio Code as an IDE, there are some very helpful extensions.
+  * **Icons Pack**: [Material Icons](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+  * **Syntax Highlighting**: [Sublime Babel](https://marketplace.visualstudio.com/items?itemName=joshpeng.sublime-babel-vscode)
 
 ### ES6/ES7 JavaScript
 * Use `let` or `const` instead of `var`
