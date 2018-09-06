@@ -20,8 +20,28 @@
 
 * A React application can be seen as a **component tree** having one root component (App or App.js) and a potentially infinite amount of nested child components.
 * Every component must return or render **JSX** code. This defines the HTML code React will render to the DOM.
-  * JSX **is not** HTML. It is "syntactic sugar" for JavaScript which allows you to write HTML-like code instead of several `React.createElemet();` calls.
-  * Every component has a built-in `render()` method.
+  * JSX **is not** HTML. It is "syntactic sugar" for JavaScript which allows you to write HTML-like code instead of several `React.createElement();` calls.
+  * Every component has a built-in `render()` method that calls `React.createElement()` on every JSX element inside of it automatically.
+* JSX does yield some restrictions:
+  * Because JavaScript has certain reserved keywords that cannot be used in JSX. For example, to assign a class to a JSX element, `className` must be used rather than `class`.
+```javascript
+    <div className="App">
+```
+  * Each `return()` method can only contain **one root element**. This means in order to return multiple adjacent elements with a single `return()` method, a higher-order component (HOC) must be used as a wrapper.
+    * An example of this can be seen in the repository `src\hoc\Auxiliary.js` which simply returns the child elements within it. An example usage of this HOC can be seen below.
+```javascript
+class App extends Component {
+  render() {
+    return (
+      <Auxiliary>
+        <div className="App">
+          <h1>This is a React App</h1>
+        </div>
+      </Auxiliary>
+    )
+  }
+}
+```
 
 ## Create-React-App Notes
 * After cloning the repository to your local machine, navigate to the folder in your terminal/command line and type `npm install`. This will install all dependencies that were not pushed to GitHub thanks to the .gitignore file.
