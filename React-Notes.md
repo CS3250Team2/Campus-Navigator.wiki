@@ -16,9 +16,26 @@
   * A component can be compared to a lego brick, allowing us to build upon other components to make full web applications.
 
 ![React Components Example](https://i.imgur.com/h5E4048.png)
-###### Photo by: Maximilian Schwarzmüller
+###### Photo by: Maximilian Schwarzmüller  
+
+* A React application can be seen as a **component tree** having one root component (App or App.js) and a potentially infinite amount of nested child components.
+* Every component must return or render **JSX** code. This defines the HTML code React will render to the DOM.
+  * JSX **is not** HTML. It is "syntactic sugar" for JavaScript which allows you to write HTML-like code instead of several `React.createElemet();` calls.
+  * Every component has a built-in `render()` method.
+
+## Create-React-App Notes
+* After cloning the repository to your local machine, navigate to the folder in your terminal/command line and type `npm install`. This will install all dependencies that were not pushed to GitHub thanks to the .gitignore file.
+* After `npm install` is finished, you can run the command `npm start` which will launch the development environment as well as open the live preview in your default web browser which will update every time a file in the folder is modified and saved.
+* If you would like to shut down the server without closing the terminal window, you can press `CTRL+C` twice.
 
 ## Useful Notes/Common Practices
+### React
+* Every React component has a built-in **props.children** argument
+* Method references can be passed as props to other components
+
+* Both Firefox and Chrome have a React Developer Tools plugin that makes live development much easier.
+
+### ES6/ES7 JavaScript
 * Use `let` or `const` instead of `var`
   * `let` is used for standard variables
   * `const` for constant, unchanging values
@@ -78,7 +95,3 @@ const newObject = {
     school: 'MSU'
 }
 ```
-* Every React component has a built-in **props.children** argument
-* Method references can be passed as props to other components
-
-* Both Firefox and Chrome have a React Developer Tools plugin that makes live development much easier.
