@@ -31,11 +31,11 @@ https://expressjs.com/
 Possible resources we can consolidate into our own website:
 (Updated 8/29 10:40am)
 
-**Library**: https://library.auraria.edu/
+Library: https://library.auraria.edu/
 
-**Auraria Parking**: https://www.ahec.edu/services-departments/parking
+Auraria Parking: https://www.ahec.edu/services-departments/parking
 
-**AHEC Finals schedule**: http://dillon.ahec.edu/mastercalendar/MasterCalendar.aspx
+AHEC Finals schedule: http://dillon.ahec.edu/mastercalendar/MasterCalendar.aspx
 
 React tutorial
 
@@ -44,3 +44,7 @@ https://reactjs.org/tutorial/tutorial.html
 How to use this wiki:
 
 https://help.github.com/articles/about-github-wikis/
+
+multiple modules
+
+https://stackoverflow.com/questions/46039976/exporting-multiple-modules-in-react-js
