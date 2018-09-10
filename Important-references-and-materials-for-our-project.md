@@ -31,11 +31,17 @@ https://expressjs.com/
 Possible resources we can consolidate into our own website:
 (Updated 8/29 10:40am)
 
-Library: https://library.auraria.edu/
+Library: 
 
-Auraria Parking: https://www.ahec.edu/services-departments/parking
+https://library.auraria.edu/
 
-AHEC Finals schedule: http://dillon.ahec.edu/mastercalendar/MasterCalendar.aspx
+Auraria Parking: 
+
+https://www.ahec.edu/services-departments/parking
+
+AHEC Finals schedule: 
+
+http://dillon.ahec.edu/mastercalendar/MasterCalendar.aspx
 
 React tutorial
 
