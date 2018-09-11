@@ -57,3 +57,6 @@ https://stackoverflow.com/questions/46039976/exporting-multiple-modules-in-react
 
 Send uploaded html to our backend (will check filesize/filetype before sending)
 https://www.npmjs.com/package/express-fileupload
+
+JS file parser
+https://www.npmjs.com/package/react-file-reader
